@@ -51,9 +51,9 @@ Accuracy
 
 Compared models to choose the best one.
 
-Best Model: Random Forest (example)
+Best Model: Random Forest
 
-Accuracy Achieved: ~82% (replace with your actual result)
+Accuracy Achieved: ~83%
 
 **Installation & Usage**
 
